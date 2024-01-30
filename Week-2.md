@@ -1,1 +1,0 @@
-This will contain all work done for Week 2 of Network Fundamentals. 
