@@ -5,10 +5,10 @@ Commands:
 * ping (IP address OR site) Works on websites as well as IP addresses.
 
 Problem:
-* When I tried to ping the site I was having trouble due to the HTTPS://www at the beginning. I remembered that HTTPS is a protocol so it wouldn't make sense to add it to the site URL. When I tried with the www., I noticed that it pinged the wrong domain, so I decided to only ping the domain name. Only using the domain name seemed to work.
+* At first I had trouble with the pinging due to an invalid format. I then remembered that HTTPS is a protocol, so it wouldn't make sense to add it to the ping. Removing the HTTPS did allow me to ping, but it was the wrong site, so I tried something new. Only using the part of the URL after the www., the root domain name, I was able to ping the site correctly and finish the lab. 
 
 What is a MAC address and what are its components?
-* A MAC address consists of six 8-bit chunks. To make the address more readable, the base 16 counting system is used to shorten the address from xxxxxxxx:xxxxxxxx:xxxxxxxx:xxxxxxxx:xxxxxxxx:xxxxxxxx to xx:xx:xx:xx:xx:xx. The first half is called the OUI and the latter half is the unique ID. The OUI defines which vender created the network interface card, and the unique ID is to differentiate your MAC address from others. 
+* A MAC address consists of six 8-bit chunks. To make the address more readable, the base 16 counting system is used to shorten the address from xxxxxxxx:xxxxxxxx:xxxxxxxx:xxxxxxxx:xxxxxxxx:xxxxxxxx to xx:xx:xx:xx:xx:xx. The first half is called the OUI and the latter half is the unique ID. The OUI defines which vender created the network interface card. The unique ID is to differentiate your MAC address from others. 
 
 How to get a MAC address.
 * Every network interface card comes with a unique MAC address. To get a MAC address, you must have a network interface card. To change a MAC, you must change your network interface card. 
