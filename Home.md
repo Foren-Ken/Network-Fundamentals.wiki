@@ -2,9 +2,10 @@ Welcome to the Network-Fundamentals wiki!
 
 Basic Format:
 Summary:
-*  
+* x
 Commands:
-* 
+* x
 Problems:
-* 
-(Any extra questions)
+* x
+(Any extra questions):
+* x
